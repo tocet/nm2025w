@@ -1,0 +1,5 @@
+Idently NumPy Tutorial
+youtube.com/watch?v=1qc9xn7wmFw&list=PL4KX3oEgJcffzDkv6IiZJF3v17GbLv7Wo&index=1&pp=iAQB
+
+Python Programming And Numerical Methods: A Guide For Engineers And Scientists
+https://pythonnumericalmethods.studentorg.berkeley.edu/notebooks/Index.html
